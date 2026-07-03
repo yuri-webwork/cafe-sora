@@ -1,0 +1,158 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Hiragino Kaku Gothic ProN", "Yu Gothic", sans-serif;
+    color: #333;
+    line-height: 1.8;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 40px;
+    background-color: #fff;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.logo {
+    font-size: 24px;
+    letter-spacing: 1px;
+}
+
+.nav-list {
+    display: flex;
+    list-style: none;
+    gap: 30px;
+}
+
+.hero {
+    height: 60vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    background-color: #5c4033;
+    color: #fff;
+}
+
+.hero-catch {
+    font-size: 28px;
+    margin-bottom: 24px;
+    letter-spacing: 1px;
+}
+
+.hero-btn {
+    display: inline-block;
+    padding: 12px 32px;
+    border: 1px solid #fff;
+    border-radius: 30px;
+    transition: 0.3s;
+}
+
+.hero-btn:hover {
+    background-color: #fff;
+    color: #5c4033;
+}
+
+.about {
+    max-width: 700px;
+    margin: 0 auto;
+    padding: 100px 20px;
+    text-align: center;
+}
+
+.section-title {
+    font-size: 32px;
+    margin-bottom: 40px;
+    letter-spacing: 2px;
+}
+
+.about-text {
+    font-size: 16px;
+}
+
+.menu {
+    background-color: #f7f3ef;
+    padding: 100px 20px;
+    text-align: center;
+}
+
+.menu-list {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 30px;
+    margin-top: 40px;
+}
+
+.menu-item {
+    background-color: #fff;
+    padding: 40px 30px;
+    width: 220px;
+    border-radius: 8px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+}
+
+.menu-name {
+    font-size: 18px;
+    margin-bottom: 12px;
+}
+
+.menu-price {
+    color: #5c4033;
+    font-weight: bold;
+}
+
+.access {
+    max-width: 600px;
+    margin: 0 auto;
+    padding: 100px 20px;
+    text-align: center;
+}
+
+.access-info p {
+    margin-bottom: 16px;
+    font-size: 16px;
+}
+
+.access-label {
+    display: inline-block;
+    width: 100px;
+    font-weight: bold;
+    color: #5c4033;
+}
+
+.footer {
+    background-color: #5c4033;
+    color: #fff;
+    text-align: center;
+    padding: 30px;
+    font-size: 14px;
+}
+
+@media (max-width: 600px) {
+    .header {
+        flex-direction: column;
+        gap: 16px;
+    }
+
+    .nav-list {
+        gap: 16px;
+    }
+
+    .hero-catch {
+        font-size: 22px;
+    }
+}
